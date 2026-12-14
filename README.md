@@ -1,6 +1,6 @@
 # Hermes Music DNA Agent
 
-Neural vocal separation, groove extraction, and sonic reconstruction agent deployed as an isolated Hermes Agent on Hetzner host `62.238.29.81`.
+Neural vocal separation, groove extraction, and sonic reconstruction agent deployed as an isolated Hermes Agent on a dedicated Hetzner host.
 
 ---
 
